@@ -1,0 +1,6 @@
+services:
+  githubdesktoptw:
+    image: githubdesktoptw
+    build:
+      context: .
+      dockerfile: ./Dockerfile
