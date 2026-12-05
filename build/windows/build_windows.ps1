@@ -2,11 +2,11 @@ Set-StrictMode -Version Latest
 $ErrorActionPreference = "Stop"
 
 $repoRoot = [System.IO.Path]::GetFullPath((Join-Path $PSScriptRoot "..\.."))
-$venv = "C:\Users\weifl\AppData\Local\ghd-zh-build-venv"
+$venv = Join-Path $env:LOCALAPPDATA "ghd-zh-build-venv"
 $python = Join-Path $venv "Scripts\python.exe"
 $pyinstaller = Join-Path $venv "Scripts\pyinstaller.exe"
 $outDir = Join-Path $repoRoot "dist\windows"
-$workDir = "C:\Users\weifl\AppData\Local\ghd-zh-build-work\windows"
+$workDir = Join-Path $env:LOCALAPPDATA "ghd-zh-build-work\windows"
 $specDir = Join-Path $workDir "spec"
 $pyiWorkDir = Join-Path $workDir "tmp"
 

@@ -41,7 +41,7 @@ powershell -NoProfile -ExecutionPolicy Bypass -File .\Windows\GithubDesktopZhToo
 新增跨平台工具：`tools/ghd_zh_tool.py`  
 支援 `Windows / Linux / WSL Ubuntu / Android(Termux)`。
 
-> 建議在純英文路徑建置（例如 `C:\Users\weifl\AppData\Local\ghd-repo-build`），可避免部分打包工具在中文路徑下失敗。
+> 建議在純英文路徑建置（例如 `C:\ghd-repo-build`），可避免部分打包工具在中文路徑下失敗。
 
 常用指令：
 
@@ -66,7 +66,7 @@ powershell -NoProfile -ExecutionPolicy Bypass -File .\build\windows\build_window
 #### Build: Linux binary (through WSL Ubuntu)
 
 ```powershell
-wsl -d Ubuntu -- bash -lc "chmod +x /mnt/c/Users/weifl/OneDrive/文件/GitHub/GithubDesktopTW/build/linux/bootstrap_wsl_ubuntu.sh && /mnt/c/Users/weifl/OneDrive/文件/GitHub/GithubDesktopTW/build/linux/bootstrap_wsl_ubuntu.sh"
+wsl -d Ubuntu -- bash -lc "chmod +x ./build/linux/bootstrap_wsl_ubuntu.sh && ./build/linux/bootstrap_wsl_ubuntu.sh"
 powershell -NoProfile -ExecutionPolicy Bypass -File .\build\linux\build_linux_from_windows.ps1
 ```
 

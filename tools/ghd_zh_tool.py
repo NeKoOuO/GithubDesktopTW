@@ -157,12 +157,16 @@ def wsl_distros() -> list[str]:
         proc = subprocess.run(
             ["wsl.exe", "-l", "-q"],
             capture_output=True,
-            text=True,
             check=True,
         )
     except Exception:
         return []
-    lines = [_strip_nul(x) for x in proc.stdout.splitlines()]
+    raw = proc.stdout or b""
+    if b"\x00" in raw:
+        decoded = raw.decode("utf-16-le", errors="ignore")
+    else:
+        decoded = raw.decode("utf-8", errors="ignore")
+    lines = [_strip_nul(x) for x in decoded.splitlines()]
     return [x for x in lines if x]
 
 

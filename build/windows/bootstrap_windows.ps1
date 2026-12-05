@@ -1,7 +1,7 @@
 Set-StrictMode -Version Latest
 $ErrorActionPreference = "Stop"
 
-$venv = "C:\Users\weifl\AppData\Local\ghd-zh-build-venv"
+$venv = Join-Path $env:LOCALAPPDATA "ghd-zh-build-venv"
 
 if (-not (Test-Path -LiteralPath $venv)) {
   python -m venv $venv
