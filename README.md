@@ -1,6 +1,6 @@
 # GithubDesktopTW
 
-### 目前最新版本 3.4.18
+### 目前最新版本 3.5.6（Windows；對照檔與繁中產物來自 [B.M GitHub Desktop 正體中文化](https://github.com/BoringMan314/bm-githubdesktop-tw)，依 [MIT License](LICENSE) 授權，`Copyright (c) 2026 BoringMan314`）
 
 此工具為 GitHubDesktop 的正體中文化。
 
